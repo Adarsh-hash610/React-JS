@@ -1,0 +1,26 @@
+{
+  "name": "react-js",
+  "version": "1.0.0",
+  "description": "Here, we are going to study react",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adarsh-hash610/React-JS.git"
+  },
+  "keywords": [
+    "react"
+  ],
+  "author": "Adarsh Pandey",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Adarsh-hash610/React-JS/issues"
+  },
+  "homepage": "https://github.com/Adarsh-hash610/React-JS#readme",
+  "dependencies": {
+    "parcel": "^2.16.4",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}
