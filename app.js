@@ -1,11 +1,22 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 
-// JSX - HTMl-like or XML-like syntax...
-// JSX(transpiles before it reaches to js) - PARCEL - Bable
-// JSX => React.createElement => ReactElement- JS object => HTMLElement(render).
-// Bable is a javascript compiler or transpiler.
-const jsxHeading = <h1 id="heading">React using JSX</h1>
+
+const TitleComponent =()=>( 
+    <h1 id="heading" className="head" tabIndex="5">
+        This is a title component.
+        </h1>
+);
+
+// React functional component 
+// Component composition
+const HeadingComponent = ()=>{
+    return (<div id="container">
+    <h1 id="heading">React functional component</h1>
+    <TitleComponent/>
+    </div>
+    )
+}
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(jsxHeading);
+root.render(<HeadingComponent/>);
