@@ -1,36 +1,11 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-// const heading = React.createElement('h1',
-//     {id:"heading"},
-//     "Namaste India!!"
-// );
 
-// Adding nested structure...
-
-// const parent =React.createElement("div",
-//     {id:"parent"},
-//     React.createElement("div",
-//         {id:"child"},
-//         React.createElement("h1",
-//             {id:"heading"},
-//             "this is h1 tag"
-//         )
-//     )
-// );
-
-// Adding the sibling...
-const parent =React.createElement("div",
-    {id:"parent"},
-    [React.createElement("div",
-        {id:"child"},
-        [React.createElement("h1",{id:"heading"},
-            "Namaste India!!"), 
-            React.createElement("h2",
-                {id:"heading"},
-                "I am an h2 tag")]
-    )]
-);
-
+// JSX - HTMl-like or XML-like syntax...
+// JSX(transpiles before it reaches to js) - PARCEL - Bable
+// JSX => React.createElement => ReactElement- JS object => HTMLElement(render).
+// Bable is a javascript compiler or transpiler.
+const jsxHeading = <h1 id="heading">React using JSX</h1>
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(parent);
+root.render(jsxHeading);
