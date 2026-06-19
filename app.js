@@ -1,22 +1,79 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 
-// React element
-const title = ( 
-    <h1 id="heading" className="head" tabIndex="5">
-        This is a title element.
-        </h1>
-);
 
-// React functional component 
-// Component composition
-const HeadingComponent = ()=>{
-    return (<div id="container">
-        {title}
-    <h1 id="heading">React functional component</h1>
-    </div>
+// Components...
+/*
+Header
+    -logo
+    -Nav items
+Body
+    -Search
+    -Restaurant container
+    -Restaurant card
+Footer
+    -copyright
+    -links
+    -address
+    -contact
+*/
+
+
+const Header = ()=> {
+    return (
+        <div className="header">
+            <div className="logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8OuehiKgX4SAjQeOmZnepWy7EhtuqTcg0YR4JkXIGFg&s=10"/>
+            </div>
+            <div className="nav-items">
+                <ul>
+                    <li>Home</li>
+                    <li>Contact Us</li>
+                    <li>About</li>
+                    <li>Help</li>
+                    <li>Cart</li>
+                    
+                </ul>
+            </div>
+
+        </div>
+    )
+};
+
+const RestroCard = () =>{
+    return(
+        <div className="res-card" style={{backgroundColor:"#9b9898"}}>
+            <h3>Balaji Foods</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZFcnA0ic2J7aKFnIbiQe_162HCFpokxlijmoaPNz07Q&s=10"/>
+            <h4>Chinese, French, Asian</h4>
+            <h4>4.4 Star</h4>
+            <h4>Fastest Delivery</h4>
+        </div>
     )
 }
 
+const Body = ()=> {
+    return(
+        <div className="body">
+            <div className="search">Search</div>
+            <div className="restro-container">
+                <RestroCard/>
+                <RestroCard/>
+                
+            </div>
+        </div>
+    )
+};
+const AppLayout = ()=> {
+    return (
+        <div className="app">
+            <Header/>
+            <Body/>
+        </div>
+    )
+}
+
+
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(<HeadingComponent/>);
+root.render(<AppLayout/>);
