@@ -40,12 +40,12 @@ const Header = ()=> {
     )
 };
 
-const RestroCard = () =>{
+const RestroCard = (props) =>{
     return(
         <div className="res-card" style={{backgroundColor:"#9b9898"}}>
-            <h3>Balaji Foods</h3>
+            <h3>{props.name}</h3>
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZFcnA0ic2J7aKFnIbiQe_162HCFpokxlijmoaPNz07Q&s=10"/>
-            <h4>Chinese, French, Asian</h4>
+            <h4>{props.cuisine}</h4>
             <h4>4.4 Star</h4>
             <h4>Fastest Delivery</h4>
         </div>
@@ -57,8 +57,9 @@ const Body = ()=> {
         <div className="body">
             <div className="search">Search</div>
             <div className="restro-container">
-                <RestroCard/>
-                <RestroCard/>
+                <RestroCard name="Balaji Restro" cuisine="Chinese, French, Asian"/>
+                <RestroCard name="Shri Ram Restro" cuisine="North Indian, South Indian"/>
+                <RestroCard name="KFC" cuisine="Burger, Coke, Noodles"/>
                 
             </div>
         </div>
