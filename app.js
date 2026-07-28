@@ -46,8 +46,8 @@ const RestroCard = (props) =>{
             <h3>{props.name}</h3>
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZFcnA0ic2J7aKFnIbiQe_162HCFpokxlijmoaPNz07Q&s=10"/>
             <h4>{props.cuisine}</h4>
-            <h4>4.4 Star</h4>
-            <h4>Fastest Delivery</h4>
+            <h4>{props.rating}</h4>
+            <h4>{props.delivery}</h4>
         </div>
     )
 }
@@ -57,9 +57,9 @@ const Body = ()=> {
         <div className="body">
             <div className="search">Search</div>
             <div className="restro-container">
-                <RestroCard name="Balaji Restro" cuisine="Chinese, French, Asian"/>
-                <RestroCard name="Shri Ram Restro" cuisine="North Indian, South Indian"/>
-                <RestroCard name="KFC" cuisine="Burger, Coke, Noodles"/>
+                <RestroCard name="Balaji Restro" cuisine="Chinese, French, Asian" rating="4.4 star" delivery="Within 10 minutes"/>
+                <RestroCard name="Shri Ram Restro" cuisine="North Indian, South Indian" rating="4.2 star" delivery= "Within 5 minutes"/>
+                <RestroCard name="KFC" cuisine="Burger, Coke, Noodles" rating="4.5 star" delivery = "Within 2 minutes"/>
                 
             </div>
         </div>
