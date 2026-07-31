@@ -30,7 +30,8 @@
 .res-card{
     width: 200px;
     margin: 5px;
-    padding: 10px;
+    padding: 5px;
+    border-radius: 3px;
     /* box-sizing: border-box; */
 }
 
@@ -41,12 +42,12 @@
 
 .res-card img{
     width: 100%;
-    height: 120px;
+    height: 150px;
     object-fit: cover;
 }
 .res-card h3,
 .res-card h4 {
-    margin: 6px 0;
+    margin: 10px 0;
 }
 
 .restro-container{
